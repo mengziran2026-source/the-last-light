@@ -80,6 +80,7 @@ function interact(spot) {
   const held = chosenItem();
   if (held) {
     useOn(spot, held);
+    clearChoice();
     return;
   }
   if (spot.activate) {
