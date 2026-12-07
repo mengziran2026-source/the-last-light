@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+<title>The Last Light — a point-and-click tale</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <div id="stage">
+
+    <!-- the painted room, and the hotspots laid over it -->
+    <div id="scene" aria-live="polite"></div>
+    <div id="flash"></div>
+    <div id="vignette"></div>
+
+    <!-- subtitles, what you carry, and the four buttons -->
+    <div id="hud">
+      <div id="subtitle"></div>
+      <div id="bar">
+        <div id="inventory" aria-label="What Soot is carrying"></div>
+        <div id="heldChip"></div>
+        <div id="roomname"></div>
+        <div id="tools">
+          <button class="btn" id="btnHint" title="A nudge, not the answer (H)">Instinct</button>
+          <button class="btn" id="btnLook" title="Show what can be touched (L)">Look</button>
+          <button class="btn" id="btnSound" title="Sound on or off (M)">Sound</button>
+          <button class="btn" id="btnRestart" title="Start the night again">Again</button>
+        </div>
+      </div>
+    </div>
+
+    <div id="hover"></div>
+
+    <!-- title card -->
+    <div class="overlay" id="title">
+      <div class="card">
+        <div class="kicker">Cormorant Point &nbsp;·&nbsp; 1897</div>
+        <h1>The Last Light</h1>
+        <p class="sub">A storm coming in. The keeper gone. The lamp cold.<br>
+        You are a cat with four good legs and not much time.</p>
+        <div class="acts">
+          <button class="big" id="btnStart">Light the lamp</button>
+          <button class="big ghost" id="btnContinue" style="display:none">Continue</button>
+        </div>
+        <p class="hintline">Click to look, take and use. Tab moves between things, Enter touches them.</p>
+      </div>
+    </div>
+
+    <!-- the last card -->
+    <div class="overlay" id="ending">
+      <div class="card" id="endingCard"></div>
+    </div>
+
+  </div>
+</div>
+<noscript>This game needs JavaScript, and a desktop browser to run it.</noscript>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>

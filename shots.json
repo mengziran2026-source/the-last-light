@@ -1,0 +1,6 @@
+[
+  { "name": "1-cottage.jpg",   "query": "?shot=start", "shows": "Soot by the hearth, five hotspots lit up, a line of narration, two things carried" },
+  { "name": "2-cellar.jpg",    "query": "?shot=cellar", "shows": "Elias hurt in the cellar, candlelight, the tin of spare wicks" },
+  { "name": "3-lamplight.jpg", "query": "?shot=lamp",  "shows": "the lamp lit, the clockwork oiled, the shutter open and the beam out" },
+  { "name": "4-ending.jpg",    "query": "?shot=end",   "shows": "the last card, and the two ways out of it" }
+]
